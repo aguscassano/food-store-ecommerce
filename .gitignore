@@ -1,0 +1,25 @@
+# Frontend (Node / Vite)
+node_modules/
+dist/
+
+# Backend (Gradle / Java)
+.gradle/
+**/build/
+!**/src/**/build/
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# Base de datos H2 local (no afecta a frontend/public/data/)
+backend/data/
+*.mv.db
+*.trace.db
+
+# IDEs y sistema operativo
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Comprimidos de entrega
+*.zip

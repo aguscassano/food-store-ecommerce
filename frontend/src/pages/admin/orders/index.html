@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestión de Pedidos - Food Store</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+<div class="admin-layout">
+  <!-- Sidebar -->
+  <aside class="admin-sidebar">
+    <h2>Panel Admin</h2>
+    <nav class="admin-nav">
+      <ul>
+        <li><a href="../adminHome/index.html">Dashboard</a></li>
+        <li><a href="../categories/index.html">Categorías</a></li>
+        <li><a href="../products/index.html">Productos</a></li>
+        <li><a href="./index.html">Pedidos</a></li>
+        <li><a href="../../store/home/index.html" class="link-store">Ver Tienda</a></li>
+      </ul>
+    </nav>
+    <button id="btn-logout" class="btn-danger">Cerrar Sesión</button>
+  </aside>
+
+  <!-- Contenido Principal -->
+  <main class="admin-content">
+    <div class="header-actions">
+      <h1>Gestión de Pedidos</h1>
+      <div class="filter-group">
+        <label for="filtro-estado">Filtrar por estado:</label>
+        <select id="filtro-estado">
+          <option value="TODOS">Todos los pedidos</option>
+          <option value="PENDIENTE">Pendiente</option>
+          <option value="EN_PREPARACION">En Preparación</option>
+          <option value="ENTREGADO">Entregado</option>
+          <option value="CANCELADO">Cancelado</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="lista-pedidos-admin" class="orders-grid">
+      <!-- Tarjetas de pedidos inyectadas por JS -->
+    </div>
+  </main>
+</div>
+
+<!-- Modal Detalle y Cambio de Estado -->
+<dialog id="modal-pedido-admin" class="modal">
+  <h3>Detalle del Pedido #<span id="modal-ord-id"></span></h3>
+
+  <div class="modal-info">
+    <p><strong>Cliente:</strong> <span id="modal-ord-cliente"></span></p>
+    <p><strong>Fecha:</strong> <span id="modal-ord-fecha"></span></p>
+    <p><strong>Método de Pago:</strong> <span id="modal-ord-pago"></span></p>
+  </div>
+
+  <h4>Productos:</h4>
+  <div id="modal-ord-productos" class="modal-products-list">
+    <!-- Detalles inyectados por JS -->
+  </div>
+
+  <h4>Total: $<span id="modal-ord-total"></span></h4>
+
+  <form id="form-estado-pedido" class="modal-actions">
+    <input type="hidden" id="edit-ord-id" />
+    <label for="select-nuevo-estado">Cambiar Estado:</label>
+    <select id="select-nuevo-estado">
+      <option value="PENDIENTE">PENDIENTE</option>
+      <option value="EN_PREPARACION">EN_PREPARACION</option>
+      <option value="ENTREGADO">ENTREGADO</option>
+      <option value="CANCELADO">CANCELADO</option>
+    </select>
+
+    <button type="button" id="btn-cerrar-modal" class="btn-secondary">Cerrar</button>
+    <button type="submit" class="btn-primary">Actualizar Estado</button>
+  </form>
+</dialog>
+
+<script type="module" src="./orders.ts"></script>
+</body>
+</html>

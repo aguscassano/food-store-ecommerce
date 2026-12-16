@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo - Food Store</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+<header class="navbar">
+  <h2>Food Store</h2>
+  <nav>
+    <a href="./index.html">Inicio</a>
+    <a href="../../client/orders/index.html">Mis Pedidos</a>
+    <a href="../cart/index.html">Carrito <span id="cart-count">(0)</span></a>
+    <button id="btn-logout">Cerrar Sesión</button>
+  </nav>
+</header>
+
+<div class="container">
+  <aside class="sidebar">
+    <h3>Categorías</h3>
+    <ul id="lista-categorias">
+      <!-- Se carga "Todas" + categorías activas -->
+    </ul>
+  </aside>
+
+  <main class="main-content">
+    <div class="toolbar">
+      <input type="text" id="input-busqueda" placeholder="Buscar producto..." />
+
+      <select id="select-orden">
+        <option value="default">Ordenar por...</option>
+        <option value="az">Nombre: A - Z</option>
+        <option value="za">Nombre: Z - A</option>
+        <option value="precio-asc">Precio: Menor a Mayor</option>
+        <option value="precio-desc">Precio: Mayor a Menor</option>
+      </select>
+    </div>
+
+    <div id="grid-productos" class="grid">
+      <!-- Tarjetas renderizadas por JS -->
+    </div>
+  </main>
+</div>
+
+<script type="module" src="./home.ts"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mis Pedidos - Food Store</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <h2>Food Store</h2>
+      <nav>
+        <a href="../../store/home/index.html">Volver al Catálogo</a>
+      </nav>
+    </header>
+
+    <main class="orders-container" style="padding: 20px;">
+      <h2>Historial de Pedidos</h2>
+      <div id="orders-list">
+      </div>
+    </main>
+
+    <!-- Modal nativo para el detalle del pedido -->
+    <dialog id="modal-detalle" style="width: 50%; padding: 20px; border-radius: 8px; border: 1px solid #ccc;">
+      <h3>Detalle del Pedido #<span id="modal-id"></span></h3>
+      <p><strong>Estado:</strong> <span id="modal-estado"></span></p>
+      <p><strong>Fecha:</strong> <span id="modal-fecha"></span></p>
+      <p><strong>Forma de pago:</strong> <span id="modal-pago"></span></p>
+      
+      <div id="modal-productos" style="margin: 15px 0;">
+        <!-- Detalles de productos inyectados acá -->
+      </div>
+      
+      <h4>Total: $<span id="modal-total"></span></h4>
+      <button id="btn-cerrar-modal" class="btn-primary">Cerrar</button>
+    </dialog>
+
+    <script type="module" src="./orders.ts"></script>
+  </body>
+</html>

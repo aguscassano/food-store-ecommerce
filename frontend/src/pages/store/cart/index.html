@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi Carrito - Food Store</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <h2>Food Store</h2>
+      <nav>
+        <a href="../home/index.html">Volver al Catálogo</a>
+      </nav>
+    </header>
+
+    <main class="cart-container">
+      <h2>Mi Carrito</h2>
+      
+      <div id="cart-items" class="cart-items">
+      </div>
+      
+      <div class="cart-summary">
+        <h3>Resumen del Pedido</h3>
+        <p>Subtotal: $<span id="subtotal">0.00</span></p>
+        <p>Envío: $<span id="envio">0.00</span></p>
+        <h3>Total: $<span id="total">0.00</span></h3>
+        
+        <form id="checkout-form" style="display: none; margin-top: 20px;">
+          <h4>Completar Pedido</h4>
+          <input type="text" id="telefono" placeholder="Teléfono" required style="display: block; margin-bottom: 10px;" />
+          <select id="forma-pago" required style="display: block; margin-bottom: 10px;">
+            <option value="EFECTIVO">Efectivo</option>
+            <option value="TARJETA">Tarjeta</option>
+            <option value="TRANSFERENCIA">Transferencia</option>
+          </select>
+          <button type="submit" class="btn-primary">Confirmar Pedido</button>
+        </form>
+      </div>
+    </main>
+
+    <script type="module" src="./cart.ts"></script>
+  </body>
+</html>

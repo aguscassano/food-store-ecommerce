@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard Admin - Food Store</title>
+    <link rel="stylesheet" href="/src/style.css" />
+</head>
+
+<body>
+    <div class="admin-layout">
+        <!-- Sidebar de Navegación -->
+        <aside class="admin-sidebar">
+            <h2>Panel Admin</h2>
+            <nav class="admin-nav">
+                <ul>
+                    <li><a href="./index.html">Dashboard</a></li>
+                    <li><a href="../categories/index.html">Categorías</a></li>
+                    <li><a href="../products/index.html">Productos</a></li>
+                    <li><a href="../orders/index.html">Pedidos</a></li>
+                    <li><a href="../../store/home/index.html" class="link-store">Ver Tienda</a></li>
+                </ul>
+            </nav>
+            <button id="btn-logout" class="btn-danger">Cerrar Sesión</button>
+        </aside>
+
+        <!-- Contenido Principal -->
+        <main class="admin-content">
+            <h1>Resumen del Sistema</h1>
+
+            <div class="dashboard-cards">
+                <div class="stat-card">
+                    <h3>Total Categorías</h3>
+                    <p id="stat-categorias" class="stat-number">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Total Productos</h3>
+                    <p id="stat-productos" class="stat-number">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Prod. Disponibles</h3>
+                    <p id="stat-disponibles" class="stat-number">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Total Pedidos</h3>
+                    <p id="stat-pedidos" class="stat-number">0</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script type="module" src="./adminHome.ts"></script>
+</body>
+
+</html>
