@@ -6,7 +6,7 @@ The repository is structured as **two independent, decoupled modules**:
 - **Frontend:** A modular web storefront and admin dashboard built with **Vite** and **TypeScript**, consuming local static JSON data through an isolated `fetch` layer and persisting session/cart state in `localStorage`.
 - **Backend:** A console-based management system built with **Java**, **JPA / Hibernate**, **Lombok**, and a file-based **H2** database, implementing unidirectional entity relationships, soft deletes, typed JPQL queries, and atomic transactions.
 
-> **Demo Video (20 min walkthrough):** [Watch the full presentation here] (https://www.youtube.com/watch?v=Ja5hvkRs50Y)
+> **Demo Video (20 min walkthrough):** [Watch the full presentation here] https://www.youtube.com/watch?v=Ja5hvkRs50Y
 
 ---
 
@@ -98,7 +98,7 @@ food-store-ecommerce/
 Clone the repository:
 
 ```bash
-git clone [https://github.com/aguscassano/food-store-ecommerce.git](https://github.com/aguscassano/food-store-ecommerce.git)
+git clone (https://github.com/aguscassano/food-store-ecommerce.git)
 cd food-store-ecommerce
 ```
 
